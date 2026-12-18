@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Logs
 logs
 *.log
@@ -23,7 +22,3 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-=======
-project.txt
-.env  
->>>>>>> 5553758bf93b718058bc281d515789926494e805
